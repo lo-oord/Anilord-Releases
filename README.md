@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <b>الإصدار 0.2.0</b> · <b>Version 0.2.0</b> · Android 7.0+
+  <b>الإصدار 0.2.1</b> · <b>Version 0.2.1</b> · Android 7.0+
 </p>
 
 ---
@@ -56,9 +56,9 @@ Choose the package for your device. **Most modern phones need `arm64-v8a`**. If 
 
 | المعمارية · Architecture | الملف · File | الحجم · Size | لمن؟ · Who is it for? |
 | --- | --- | --- | --- |
-| `arm64-v8a` | [Anilord-0.2.0-arm64-v8a.apk](https://github.com/lo-oord/Anilord-Releases/releases/download/v0.2.0/Anilord-0.2.0-arm64-v8a.apk) | 41.6 MB | معظم هواتف أندرويد الحديثة · Most modern Android phones |
-| `armeabi-v7a` | [Anilord-0.2.0-armeabi-v7a.apk](https://github.com/lo-oord/Anilord-Releases/releases/download/v0.2.0/Anilord-0.2.0-armeabi-v7a.apk) | 39.1 MB | الأجهزة الأقدم ذات 32 بت · Older 32-bit devices |
-| `universal` | [Anilord-0.2.0-universal.apk](https://github.com/lo-oord/Anilord-Releases/releases/download/v0.2.0/Anilord-0.2.0-universal.apk) | 88.5 MB | يعمل على كل الأجهزة، وحجمه أكبر · Works on every device, larger download |
+| `arm64-v8a` | [Anilord-0.2.1-arm64-v8a.apk](https://github.com/lo-oord/Anilord-Releases/releases/download/v0.2.1/Anilord-0.2.1-arm64-v8a.apk) | 41.6 MB | معظم هواتف أندرويد الحديثة · Most modern Android phones |
+| `armeabi-v7a` | [Anilord-0.2.1-armeabi-v7a.apk](https://github.com/lo-oord/Anilord-Releases/releases/download/v0.2.1/Anilord-0.2.1-armeabi-v7a.apk) | 39.1 MB | الأجهزة الأقدم ذات 32 بت · Older 32-bit devices |
+| `universal` | [Anilord-0.2.1-universal.apk](https://github.com/lo-oord/Anilord-Releases/releases/download/v0.2.1/Anilord-0.2.1-universal.apk) | 88.5 MB | يعمل على كل الأجهزة، وحجمه أكبر · Works on every device, larger download |
 
 > التطبيق نفسه في الحزم الثلاث، ويحمل الرقم نفسه، لذلك يمكنك الانتقال بينها في أي وقت دون فقدان بياناتك.
 > All three packages are the same app with the same build number, so you can switch between them at any time without losing your data.
@@ -87,41 +87,21 @@ Choose the package for your device. **Most modern phones need `arm64-v8a`**. If 
 
 ## سجل التغييرات · Changelog
 
-### 0.2.0 — 2026-12-09
+### 0.2.1 — 2026-12-09
 
 **العربية**
 
-**الإضافات**
-
-- بحث جديد بحالات واضحة: اقتراحات أثناء الكتابة، وأفضل نتيجة ببطاقة كبيرة، ورؤوس أقسام تبقى ظاهرة أثناء التمرير.
-- «الأكثر رواجاً» في شاشة البحث، من بيانات المصادر الحقيقية وبرقم لكل غلاف.
-- ورقة فلاتر جديدة تنزلق فوق شريط التنقل ولوحة المفاتيح، بأزرار «تطبيق» و«إعادة تعيين» ثابتة.
-- حالة بلا اتصال أوضح: النتائج المحفوظة تظهر مع شريط رفيع، وإعادة المحاولة تلقائية عند عودة الاتصال.
-- حماية النسخة: التطبيق يتحقق عند التشغيل من توقيع النسخة، فلا تعمل نسخة موقّعة بمفتاح آخر.
-
 **الإصلاحات**
 
-- لم يعد البناء يُنتج نسخة موقّعة بمفتاح التطوير عند غياب مفتاح الإصدار؛ يتوقف البناء برسالة واضحة.
-- تنزيلات الحلقات والمكتبة والإحصائيات لا تظهر أثناء البحث بشكل مفاجئ أو تقفز.
-- أيقونات وأغلفة موحّدة في كل الشاشات، مع تحميل وتخزين مؤقت واحد للصور.
-- تحسينات أداء عامة: تحديث آمن لعدد من الحزم، وإزالة حزمة اختبار غير مستخدمة.
+- نافذة التحديث تظهر الآن داخل نصف ساعة من نشر الإصدار، وعند العودة إلى التطبيق، لا بعد اثنتي عشرة ساعة.
+- زر «التحقق من التحديثات» في الإعدادات يجلب الإصدار الجديد فوراً.
 
 **English**
 
-**What's new**
-
-- A new search with clear states: live suggestions, a large top result, and section headers that stay visible while you scroll.
-- Popular now on the search screen, from real source data, with a number on each cover.
-- A new filters sheet that slides above the navigation bar and the keyboard, with fixed Apply and Reset buttons.
-- A clearer offline state: saved results stay with a slim strip, and the search retries by itself when the connection returns.
-- Copy protection: the app checks its own signature at launch, so a build signed with another key does not run.
-
 **Fixes**
 
-- A release build no longer falls back to debug signing when the release key is missing; it stops with a clear message.
-- Downloads, library and statistics no longer jump or appear suddenly while you search.
-- One icon set and one cached image widget across every screen.
-- General performance work: safe package updates and removal of an unused test package.
+- The update card now appears within half an hour of a release, and again when you return to the app, not after twelve hours.
+- The “Check for updates” row in Settings fetches the new build at once.
 
 ---
 
