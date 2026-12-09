@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <b>الإصدار 0.1.0</b> · <b>Version 0.1.0</b> · Android 7.0+
+  <b>الإصدار 0.2.0</b> · <b>Version 0.2.0</b> · Android 7.0+
 </p>
 
 ---
@@ -56,9 +56,9 @@ Choose the package for your device. **Most modern phones need `arm64-v8a`**. If 
 
 | المعمارية · Architecture | الملف · File | الحجم · Size | لمن؟ · Who is it for? |
 | --- | --- | --- | --- |
-| `arm64-v8a` | [Anilord-0.1.0-arm64-v8a.apk](https://github.com/lo-oord/Anilord-Releases/releases/download/v0.1.0/Anilord-0.1.0-arm64-v8a.apk) | 41.5 MB | معظم هواتف أندرويد الحديثة · Most modern Android phones |
-| `armeabi-v7a` | [Anilord-0.1.0-armeabi-v7a.apk](https://github.com/lo-oord/Anilord-Releases/releases/download/v0.1.0/Anilord-0.1.0-armeabi-v7a.apk) | 39.0 MB | الأجهزة الأقدم ذات 32 بت · Older 32-bit devices |
-| `universal` | [Anilord-0.1.0-universal.apk](https://github.com/lo-oord/Anilord-Releases/releases/download/v0.1.0/Anilord-0.1.0-universal.apk) | 88.2 MB | يعمل على كل الأجهزة، وحجمه أكبر · Works on every device, larger download |
+| `arm64-v8a` | [Anilord-0.2.0-arm64-v8a.apk](https://github.com/lo-oord/Anilord-Releases/releases/download/v0.2.0/Anilord-0.2.0-arm64-v8a.apk) | 41.6 MB | معظم هواتف أندرويد الحديثة · Most modern Android phones |
+| `armeabi-v7a` | [Anilord-0.2.0-armeabi-v7a.apk](https://github.com/lo-oord/Anilord-Releases/releases/download/v0.2.0/Anilord-0.2.0-armeabi-v7a.apk) | 39.1 MB | الأجهزة الأقدم ذات 32 بت · Older 32-bit devices |
+| `universal` | [Anilord-0.2.0-universal.apk](https://github.com/lo-oord/Anilord-Releases/releases/download/v0.2.0/Anilord-0.2.0-universal.apk) | 88.5 MB | يعمل على كل الأجهزة، وحجمه أكبر · Works on every device, larger download |
 
 > التطبيق نفسه في الحزم الثلاث، ويحمل الرقم نفسه، لذلك يمكنك الانتقال بينها في أي وقت دون فقدان بياناتك.
 > All three packages are the same app with the same build number, so you can switch between them at any time without losing your data.
@@ -79,7 +79,7 @@ Choose the package for your device. **Most modern phones need `arm64-v8a`**. If 
 ## المتطلبات · Requirements
 
 - أندرويد 7.0 أو أحدث (Android 7.0+).
-- مساحة تخزين تكفي الحزمة (88.2 MB للحزمة الشاملة) وحلقاتك المنزّلة.
+- مساحة تخزين تكفي الحزمة (88.5 MB للحزمة الشاملة) وحلقاتك المنزّلة.
 - اتصال بالإنترنت للتصفّح والتنزيل، ثم لا يلزم للتنزيلات المحفوظة.
 - Android 7.0 or newer, enough storage for the package and your downloads, and a connection for browsing. Saved downloads play offline.
 
@@ -87,47 +87,41 @@ Choose the package for your device. **Most modern phones need `arm64-v8a`**. If 
 
 ## سجل التغييرات · Changelog
 
-### 0.1.0 — 2026-12-09
+### 0.2.0 — 2026-12-09
 
 **العربية**
 
 **الإضافات**
 
-- واجهة عربية أصلية بثلاثة أوضاع: فاتح، داكن، وأسود بالكامل.
-- مكتبة شخصية تجمع «أشاهده» و«لاحقاً» و«مكتمل»، وتتزامن فوراً بين أجهزتك.
-- تنزيل الحلقات للمشاهدة دون إنترنت، مع ترتيب للتنزيلات وإشعارات تقدّم.
-- مشغّل مدمج بإيماءات الصوت والسطوع والتقديم، ويستمر في الخلفية.
-- إحصائيات مشاهدة، وإشعارات الحلقات الجديدة، ودعم كامل للعربية والإنجليزية.
-- تطبيق يعرض تحديثاته داخل التطبيق: نافذة بما الجديد، وتنزيل بنسبة مئوية، وتثبيت مباشر.
-- تسجيل الدخول بالبريد أو بحساب Google، وأجهزة موثوقة يمكن إدارتها من الإعدادات.
+- بحث جديد بحالات واضحة: اقتراحات أثناء الكتابة، وأفضل نتيجة ببطاقة كبيرة، ورؤوس أقسام تبقى ظاهرة أثناء التمرير.
+- «الأكثر رواجاً» في شاشة البحث، من بيانات المصادر الحقيقية وبرقم لكل غلاف.
+- ورقة فلاتر جديدة تنزلق فوق شريط التنقل ولوحة المفاتيح، بأزرار «تطبيق» و«إعادة تعيين» ثابتة.
+- حالة بلا اتصال أوضح: النتائج المحفوظة تظهر مع شريط رفيع، وإعادة المحاولة تلقائية عند عودة الاتصال.
+- حماية النسخة: التطبيق يتحقق عند التشغيل من توقيع النسخة، فلا تعمل نسخة موقّعة بمفتاح آخر.
 
 **الإصلاحات**
 
-- أصبح لكل هاتف معرّف خاص، فلا تختلط الأجهزة بعد استعادة نسخة احتياطية.
-- حذف الحساب يزيل بياناته من كل الأجهزة، مع إعادة المحاولة عند الحاجة.
-- التنزيلات تحترم عدد المهام المحدد في الإعدادات وتستأنف بعد الانقطاع.
-- يتوقف الصوت قبل حفظ موضع المشاهدة، فلا يستمر بعد الخروج من المشغّل.
-- حالة عدم الاتصال واضحة، مع إعادة المحاولة وعرض البيانات المحفوظة.
+- لم يعد البناء يُنتج نسخة موقّعة بمفتاح التطوير عند غياب مفتاح الإصدار؛ يتوقف البناء برسالة واضحة.
+- تنزيلات الحلقات والمكتبة والإحصائيات لا تظهر أثناء البحث بشكل مفاجئ أو تقفز.
+- أيقونات وأغلفة موحّدة في كل الشاشات، مع تحميل وتخزين مؤقت واحد للصور.
+- تحسينات أداء عامة: تحديث آمن لعدد من الحزم، وإزالة حزمة اختبار غير مستخدمة.
 
 **English**
 
 **What's new**
 
-- A native Arabic interface with three appearances: light, dark and pure black.
-- A personal library for watching, planned and completed titles, synced instantly across your devices.
-- Episode downloads for offline viewing, with a download queue and progress notifications.
-- A built-in player with sound, brightness and seek gestures that keeps playing in the background.
-- Watch statistics, new-episode alerts, and full Arabic and English support.
-- Updates delivered inside the app: what's new, a percentage download and a direct install.
-- Email or Google sign-in, with trusted devices you can manage from settings.
+- A new search with clear states: live suggestions, a large top result, and section headers that stay visible while you scroll.
+- Popular now on the search screen, from real source data, with a number on each cover.
+- A new filters sheet that slides above the navigation bar and the keyboard, with fixed Apply and Reset buttons.
+- A clearer offline state: saved results stay with a slim strip, and the search retries by itself when the connection returns.
+- Copy protection: the app checks its own signature at launch, so a build signed with another key does not run.
 
 **Fixes**
 
-- Every phone now has its own identifier, so devices no longer merge after a backup restore.
-- Deleting an account removes its data from every device, retrying when needed.
-- Downloads respect the concurrency limit set in settings and resume after a drop.
-- Sound stops before the playback position is saved, so it never continues after leaving the player.
-- The offline state is clear, with a retry and the saved data still shown.
+- A release build no longer falls back to debug signing when the release key is missing; it stops with a clear message.
+- Downloads, library and statistics no longer jump or appear suddenly while you search.
+- One icon set and one cached image widget across every screen.
+- General performance work: safe package updates and removal of an unused test package.
 
 ---
 
