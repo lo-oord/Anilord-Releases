@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <b>الإصدار 0.2.2</b> · <b>Version 0.2.2</b> · Android 7.0+
+  <b>الإصدار 0.2.3</b> · <b>Version 0.2.3</b> · Android 7.0+
 </p>
 
 ---
@@ -56,9 +56,9 @@ Choose the package for your device. **Most modern phones need `arm64-v8a`**. If 
 
 | المعمارية · Architecture | الملف · File | الحجم · Size | لمن؟ · Who is it for? |
 | --- | --- | --- | --- |
-| `arm64-v8a` | [Anilord-0.2.2-arm64-v8a.apk](https://github.com/lo-oord/Anilord-Releases/releases/download/v0.2.2/Anilord-0.2.2-arm64-v8a.apk) | 41.6 MB | معظم هواتف أندرويد الحديثة · Most modern Android phones |
-| `armeabi-v7a` | [Anilord-0.2.2-armeabi-v7a.apk](https://github.com/lo-oord/Anilord-Releases/releases/download/v0.2.2/Anilord-0.2.2-armeabi-v7a.apk) | 39.1 MB | الأجهزة الأقدم ذات 32 بت · Older 32-bit devices |
-| `universal` | [Anilord-0.2.2-universal.apk](https://github.com/lo-oord/Anilord-Releases/releases/download/v0.2.2/Anilord-0.2.2-universal.apk) | 88.5 MB | يعمل على كل الأجهزة، وحجمه أكبر · Works on every device, larger download |
+| `arm64-v8a` | [Anilord-0.2.3-arm64-v8a.apk](https://github.com/lo-oord/Anilord-Releases/releases/download/v0.2.3/Anilord-0.2.3-arm64-v8a.apk) | 41.6 MB | معظم هواتف أندرويد الحديثة · Most modern Android phones |
+| `armeabi-v7a` | [Anilord-0.2.3-armeabi-v7a.apk](https://github.com/lo-oord/Anilord-Releases/releases/download/v0.2.3/Anilord-0.2.3-armeabi-v7a.apk) | 39.1 MB | الأجهزة الأقدم ذات 32 بت · Older 32-bit devices |
+| `universal` | [Anilord-0.2.3-universal.apk](https://github.com/lo-oord/Anilord-Releases/releases/download/v0.2.3/Anilord-0.2.3-universal.apk) | 88.5 MB | يعمل على كل الأجهزة، وحجمه أكبر · Works on every device, larger download |
 
 > التطبيق نفسه في الحزم الثلاث، ويحمل الرقم نفسه، لذلك يمكنك الانتقال بينها في أي وقت دون فقدان بياناتك.
 > All three packages are the same app with the same build number, so you can switch between them at any time without losing your data.
@@ -87,23 +87,19 @@ Choose the package for your device. **Most modern phones need `arm64-v8a`**. If 
 
 ## سجل التغييرات · Changelog
 
-### 0.2.2 — 2026-12-09
+### 0.2.3 — 2026-12-09
 
 **العربية**
 
-**الإضافات**
-
-- إشعار نظامي عند توفر تحديث جديد، مع فتح صفحة «حول» عند النقر.
-
 **الإصلاحات**
 
-- التحقق من عمل إشعارات الحلقات newest (worker + checkNow) بلا تغيير في المنطق.
+- تشخيص رقم الإصدار المثبت مقابل المنشور.
 
 **English**
 
-**What's new**
+**Fixes**
 
-- A system notification when a new build is available, opening the About page on tap.
+- Show installed vs published build numbers in About.
 
 ---
 
