@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <b>الإصدار 0.2.3</b> · <b>Version 0.2.3</b> · Android 7.0+
+  <b>الإصدار 0.3.0</b> · <b>Version 0.3.0</b> · Android 7.0+
 </p>
 
 ---
@@ -56,9 +56,9 @@ Choose the package for your device. **Most modern phones need `arm64-v8a`**. If 
 
 | المعمارية · Architecture | الملف · File | الحجم · Size | لمن؟ · Who is it for? |
 | --- | --- | --- | --- |
-| `arm64-v8a` | [Anilord-0.2.3-arm64-v8a.apk](https://github.com/lo-oord/Anilord-Releases/releases/download/v0.2.3/Anilord-0.2.3-arm64-v8a.apk) | 41.6 MB | معظم هواتف أندرويد الحديثة · Most modern Android phones |
-| `armeabi-v7a` | [Anilord-0.2.3-armeabi-v7a.apk](https://github.com/lo-oord/Anilord-Releases/releases/download/v0.2.3/Anilord-0.2.3-armeabi-v7a.apk) | 39.1 MB | الأجهزة الأقدم ذات 32 بت · Older 32-bit devices |
-| `universal` | [Anilord-0.2.3-universal.apk](https://github.com/lo-oord/Anilord-Releases/releases/download/v0.2.3/Anilord-0.2.3-universal.apk) | 88.5 MB | يعمل على كل الأجهزة، وحجمه أكبر · Works on every device, larger download |
+| `arm64-v8a` | [Anilord-0.3.0-arm64-v8a.apk](https://github.com/lo-oord/Anilord-Releases/releases/download/v0.3.0/Anilord-0.3.0-arm64-v8a.apk) | 41.7 MB | معظم هواتف أندرويد الحديثة · Most modern Android phones |
+| `armeabi-v7a` | [Anilord-0.3.0-armeabi-v7a.apk](https://github.com/lo-oord/Anilord-Releases/releases/download/v0.3.0/Anilord-0.3.0-armeabi-v7a.apk) | 39.2 MB | الأجهزة الأقدم ذات 32 بت · Older 32-bit devices |
+| `universal` | [Anilord-0.3.0-universal.apk](https://github.com/lo-oord/Anilord-Releases/releases/download/v0.3.0/Anilord-0.3.0-universal.apk) | 88.6 MB | يعمل على كل الأجهزة، وحجمه أكبر · Works on every device, larger download |
 
 > التطبيق نفسه في الحزم الثلاث، ويحمل الرقم نفسه، لذلك يمكنك الانتقال بينها في أي وقت دون فقدان بياناتك.
 > All three packages are the same app with the same build number, so you can switch between them at any time without losing your data.
@@ -79,7 +79,7 @@ Choose the package for your device. **Most modern phones need `arm64-v8a`**. If 
 ## المتطلبات · Requirements
 
 - أندرويد 7.0 أو أحدث (Android 7.0+).
-- مساحة تخزين تكفي الحزمة (88.5 MB للحزمة الشاملة) وحلقاتك المنزّلة.
+- مساحة تخزين تكفي الحزمة (88.6 MB للحزمة الشاملة) وحلقاتك المنزّلة.
 - اتصال بالإنترنت للتصفّح والتنزيل، ثم لا يلزم للتنزيلات المحفوظة.
 - Android 7.0 or newer, enough storage for the package and your downloads, and a connection for browsing. Saved downloads play offline.
 
@@ -87,19 +87,41 @@ Choose the package for your device. **Most modern phones need `arm64-v8a`**. If 
 
 ## سجل التغييرات · Changelog
 
-### 0.2.3 — 2026-12-09
+### 0.3.0 — 2026-12-10
 
 **العربية**
 
+**الإضافات**
+
+- إشعارات الحلقات الجديدة تعمل الآن في الخلفية وفي كل أقسام مكتبتي، مع قناة خاصة لأعمال المكتبة وصورة كبيرة وزر «شاهد الآن».
+- ملخص واحد لكل الإشعارات الزائدة، وترتيب أعمال المكتبة أولاً.
+- في إعدادات الإشعارات: حالة الإذن، حالة تحسين البطارية، آخر فحص، «إرسال إشعار تجريبي» و«فحص الآن».
+- سؤال واحد لاستثناء التطبيق من تحسين البطارية.
+
 **الإصلاحات**
 
-- تشخيص رقم الإصدار المثبت مقابل المنشور.
+- طلب إذن الإشعارات على Android 13 وما بعده عند أول تشغيل.
+- إصلاح تكرار الإشعارات: معرّف ثابت لكل حلقة وقائمة «تم الإشعار» تُقرأ وتُكتب بأمان بين العمليتين.
+- إصلاح اختفاء الإشعارات في نسخة الإصدار بسبب R8 وتقليص الموارد.
+- فتح الحلقة الصحيحة عند النقر، حتى لو كان التطبيق مغلقاً.
+- تمرير أنعم: صفوف بارتفاع معروف، مفاتيح ثابتة، وإيقاف دوران الواجهة أثناء التمرير.
 
 **English**
 
+**What's new**
+
+- New-episode notifications now work in the background and for every library section, with a library channel, a big cover and a «Watch now» action.
+- One summary for overflow, with library episodes first.
+- Notification settings now show permission and battery state, the last check, a test notification and «Check now».
+- One clean question to exempt the app from battery optimization.
+
 **Fixes**
 
-- Show installed vs published build numbers in About.
+- The notification permission is requested on Android 13+ at first launch.
+- No more repeats: a stable id per episode and an isolate-safe notified list.
+- Release builds keep their notifications again (R8 and resource shrinking rules).
+- A tap opens the right episode, even when the app was closed.
+- Smoother scrolling: known row heights, stable keys, and the hero stops rotating while scrolling.
 
 ---
 
