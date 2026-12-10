@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <b>الإصدار 0.3.0</b> · <b>Version 0.3.0</b> · Android 7.0+
+  <b>الإصدار 0.4.0</b> · <b>Version 0.4.0</b> · Android 7.0+
 </p>
 
 ---
@@ -56,9 +56,9 @@ Choose the package for your device. **Most modern phones need `arm64-v8a`**. If 
 
 | المعمارية · Architecture | الملف · File | الحجم · Size | لمن؟ · Who is it for? |
 | --- | --- | --- | --- |
-| `arm64-v8a` | [Anilord-0.3.0-arm64-v8a.apk](https://github.com/lo-oord/Anilord-Releases/releases/download/v0.3.0/Anilord-0.3.0-arm64-v8a.apk) | 41.7 MB | معظم هواتف أندرويد الحديثة · Most modern Android phones |
-| `armeabi-v7a` | [Anilord-0.3.0-armeabi-v7a.apk](https://github.com/lo-oord/Anilord-Releases/releases/download/v0.3.0/Anilord-0.3.0-armeabi-v7a.apk) | 39.2 MB | الأجهزة الأقدم ذات 32 بت · Older 32-bit devices |
-| `universal` | [Anilord-0.3.0-universal.apk](https://github.com/lo-oord/Anilord-Releases/releases/download/v0.3.0/Anilord-0.3.0-universal.apk) | 88.6 MB | يعمل على كل الأجهزة، وحجمه أكبر · Works on every device, larger download |
+| `arm64-v8a` | [Anilord-0.4.0-arm64-v8a.apk](https://github.com/lo-oord/Anilord-Releases/releases/download/v0.4.0/Anilord-0.4.0-arm64-v8a.apk) | 41.7 MB | معظم هواتف أندرويد الحديثة · Most modern Android phones |
+| `armeabi-v7a` | [Anilord-0.4.0-armeabi-v7a.apk](https://github.com/lo-oord/Anilord-Releases/releases/download/v0.4.0/Anilord-0.4.0-armeabi-v7a.apk) | 39.2 MB | الأجهزة الأقدم ذات 32 بت · Older 32-bit devices |
+| `universal` | [Anilord-0.4.0-universal.apk](https://github.com/lo-oord/Anilord-Releases/releases/download/v0.4.0/Anilord-0.4.0-universal.apk) | 88.6 MB | يعمل على كل الأجهزة، وحجمه أكبر · Works on every device, larger download |
 
 > التطبيق نفسه في الحزم الثلاث، ويحمل الرقم نفسه، لذلك يمكنك الانتقال بينها في أي وقت دون فقدان بياناتك.
 > All three packages are the same app with the same build number, so you can switch between them at any time without losing your data.
@@ -87,41 +87,43 @@ Choose the package for your device. **Most modern phones need `arm64-v8a`**. If 
 
 ## سجل التغييرات · Changelog
 
-### 0.3.0 — 2026-12-10
+### 0.4.0 — 2026-12-10
 
 **العربية**
 
 **الإضافات**
 
-- إشعارات الحلقات الجديدة تعمل الآن في الخلفية وفي كل أقسام مكتبتي، مع قناة خاصة لأعمال المكتبة وصورة كبيرة وزر «شاهد الآن».
-- ملخص واحد لكل الإشعارات الزائدة، وترتيب أعمال المكتبة أولاً.
-- في إعدادات الإشعارات: حالة الإذن، حالة تحسين البطارية، آخر فحص، «إرسال إشعار تجريبي» و«فحص الآن».
-- سؤال واحد لاستثناء التطبيق من تحسين البطارية.
+- بحث جديد ببطاقة واحدة موحّدة: الغلاف، العنوان، النوع، السنة، التقييم والحالة، مع إخفاء أي حقل مفقود.
+- نتائج البحث مرتّبة في أقسام ثابتة: المسلسلات والمواسم، الأفلام، الحلقات الخاصة وOVA، ثم المدبلج، مع شرائح تصفية مطابقة.
+- زر «ذكّرني عند التوفر» للأعمال القادمة، مع إلغاء التذكير وإشعار تلقائي عند توفر العمل.
+- «فيلم» تظهر الآن بدل رقم الحلقة في آخر الحلقات، والنافذة المنبثقة، و«تابع المشاهدة»، والمكتبة، والبحث، والمشغّل، والتنزيلات، والإشعارات والمشاركة.
 
 **الإصلاحات**
 
-- طلب إذن الإشعارات على Android 13 وما بعده عند أول تشغيل.
-- إصلاح تكرار الإشعارات: معرّف ثابت لكل حلقة وقائمة «تم الإشعار» تُقرأ وتُكتب بأمان بين العمليتين.
-- إصلاح اختفاء الإشعارات في نسخة الإصدار بسبب R8 وتقليص الموارد.
-- فتح الحلقة الصحيحة عند النقر، حتى لو كان التطبيق مغلقاً.
-- تمرير أنعم: صفوف بارتفاع معروف، مفاتيح ثابتة، وإيقاف دوران الواجهة أثناء التمرير.
+- إزالة قسم «الرائجة» وطلباته ونصوصه بالكامل.
+- النتائج لا تقفز ولا تُعاد ترتيبها أثناء وصول بقية المصادر؛ يُضاف الجديد في نهاية قسمه فقط.
+- شريط الحالة الغامض لم يعد يظهر «قريباً»؛ الحالة المجهولة لا تعرض شيئاً.
+- الأعمال القادمة لا تعرض مشاهدة أو إضافة للمكتبة أو حلقات أو تنزيلات، والأفلام لا تعرض حلقات أو مواسم.
+- نافذة تحديث التطبيق تظهر الآن فعلاً: كانت تُفتح من سياق فوق الـ Navigator، وأصبحت تُعرض عبر Overlay الـ Navigator مع الاحتفاظ بالفحص حتى تجهز الشاشة.
+- إزالة النصوص والأيقونات الزائدة من صفحة العمل، وتصحيح عنوان زر الإبلاغ ليكون مترجماً.
 
 **English**
 
 **What's new**
 
-- New-episode notifications now work in the background and for every library section, with a library channel, a big cover and a «Watch now» action.
-- One summary for overflow, with library episodes first.
-- Notification settings now show permission and battery state, the last check, a test notification and «Check now».
-- One clean question to exempt the app from battery optimization.
+- A cleaner search card: cover, title, type, year, rating and status, with missing fields hidden.
+- Search results grouped into fixed shelves: series and seasons, movies, specials/OVA, then dubbed, with matching filter chips.
+- A «Remind me when available» action for upcoming titles, with cancel and an automatic notification when the title arrives.
+- «فيلم» now replaces the episode number in the latest list, its popup, continue watching, library, search, player, downloads, notifications and share.
 
 **Fixes**
 
-- The notification permission is requested on Android 13+ at first launch.
-- No more repeats: a stable id per episode and an isolate-safe notified list.
-- Release builds keep their notifications again (R8 and resource shrinking rules).
-- A tap opens the right episode, even when the app was closed.
-- Smoother scrolling: known row heights, stable keys, and the hero stops rotating while scrolling.
+- The trending section, its requests and its strings are gone.
+- Results no longer jump or reorder while other sources answer; new cards are only appended to their shelf.
+- An unknown status no longer pretends to be upcoming; it shows nothing.
+- Upcoming titles show no watch, library, episode list or download actions, and films show no episodes or season chips.
+- The update window now opens: it was shown from a context above the Navigator; it is hosted by the navigator overlay and the found update stays pending until the first screen is ready.
+- Removed leftover helper art and text from the details page, and localized the report button's tooltip.
 
 ---
 
